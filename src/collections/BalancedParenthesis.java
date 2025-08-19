@@ -8,26 +8,23 @@ public class BalancedParenthesis {
 		Stack<Character> stack = new Stack<>();
 		
 		for (char c : input.toCharArray()) {
-			if (c =='}') stack.push(c);
-			else if (c == '{') {
+			if (c == '{' || c == '(' || c == '[') {
+				stack.push(c);
+			} else if (c == '}') {
 				if (stack.isEmpty() || stack.pop() != '{') {
-					return false; // Unmatched ccosing brace
+					return false;
 				}
 			} else if (c == ')') {
 				if (stack.isEmpty() || stack.pop() != '(') {
-					return false; // Unmatched closing parenthesis
+					return false;
 				}
-			} else if (c == '(') {
-				stack.push(c);
 			} else if (c == ']') {
 				if (stack.isEmpty() || stack.pop() != '[') {
-					return false; // Unmatched closing bracket
+					return false;
 				}
-			} else if (c == '[') {
-				stack.push(c);
 			}
 		}
-		return stack.isEmpty(); // If stack is empty, all parentheses are balanced
+		return stack.isEmpty();   // If stack is empty, all parentheses are balanced
 	}
 	
 	public static void main(String[] args) {

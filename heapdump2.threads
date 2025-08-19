@@ -1,0 +1,91 @@
+Thread 0x708ea1800
+
+  locals:
+
+Thread 0x708c3f878
+
+  locals:
+
+Thread 0x708e82ef8
+  at collections.Main.main([Ljava/lang/String;)V (Main.java:11)
+
+  locals:
+    objectId=0x708c057d8, line=0
+    objectId=0x70a600000, line=0
+    objectId=0x708efe118, line=0
+
+Thread 0x708eee858
+  at jdk.internal.misc.Unsafe.park(ZJ)V (Unsafe.java(Native Method))
+  at java.util.concurrent.locks.LockSupport.parkNanos(Ljava/lang/Object;J)V (LockSupport.java:269)
+  at java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(JLjava/util/concurrent/TimeUnit;)Z (AbstractQueuedSynchronizer.java:1852)
+  at java.lang.ref.ReferenceQueue.await(J)V (ReferenceQueue.java:71)
+  at java.lang.ref.ReferenceQueue.remove0(J)Ljava/lang/ref/Reference; (ReferenceQueue.java:143)
+  at java.lang.ref.ReferenceQueue.remove(J)Ljava/lang/ref/Reference; (ReferenceQueue.java:218)
+  at jdk.internal.ref.CleanerImpl.run()V (CleanerImpl.java:140)
+  at java.lang.Thread.runWith(Ljava/lang/Object;Ljava/lang/Runnable;)V (Thread.java:1596)
+  at java.lang.Thread.run()V (Thread.java:1583)
+  at jdk.internal.misc.InnocuousThread.run()V (InnocuousThread.java:186)
+
+  locals:
+    objectId=0x708eee2a8, line=1
+    objectId=0x708eee858, line=1
+    objectId=0x708eee2a8, line=2
+    objectId=0x708c059f8, line=2
+    objectId=0x708c682b0, line=2
+    objectId=0x708eee258, line=3
+    objectId=0x708eee258, line=4
+    objectId=0x708eee258, line=5
+    objectId=0x708eee240, line=6
+    objectId=0x708eee858, line=6
+    objectId=0x708eee858, line=6
+    objectId=0x708eee858, line=7
+    objectId=0x708e7baa8, line=7
+    objectId=0x708eee240, line=7
+    objectId=0x708eee858, line=8
+    objectId=0x708eee240, line=8
+    objectId=0x708e7baa8, line=8
+    objectId=0x708eee858, line=9
+
+Thread 0x708ea13a0
+  at java.lang.Object.wait0(J)V (Object.java(Native Method))
+  at java.lang.Object.wait(J)V (Object.java:366)
+  at java.lang.Object.wait()V (Object.java:339)
+  at java.lang.ref.NativeReferenceQueue.await()V (NativeReferenceQueue.java:48)
+  at java.lang.ref.ReferenceQueue.remove0()Ljava/lang/ref/Reference; (ReferenceQueue.java:158)
+  at java.lang.ref.NativeReferenceQueue.remove()Ljava/lang/ref/Reference; (NativeReferenceQueue.java:89)
+  at java.lang.ref.Finalizer$FinalizerThread.run()V (Finalizer.java:173)
+
+  locals:
+    objectId=0x708e84868, line=1
+    objectId=0x708e84868, line=2
+    objectId=0x708e847d0, line=3
+    objectId=0x708e847d0, line=4
+    objectId=0x708e847d0, line=5
+    objectId=0x708e84868, line=5
+    objectId=0x708ea13a0, line=6
+    objectId=0x708e84990, line=6
+
+Thread 0x708c2a3d0
+
+  locals:
+
+Thread 0x708ea1910
+
+  locals:
+
+Thread 0x708e770c8
+
+  locals:
+
+Thread 0x708ea1180
+  at java.lang.ref.Reference.waitForReferencePendingList()V (Reference.java(Native Method))
+  at java.lang.ref.Reference.processPendingReferences()V (Reference.java:246)
+  at java.lang.ref.Reference$ReferenceHandler.run()V (Reference.java:208)
+
+  locals:
+    objectId=0x708ea1180, line=2
+
+Thread 0x708c2a2b8
+
+  locals:
+
